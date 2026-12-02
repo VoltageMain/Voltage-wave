@@ -323,7 +323,7 @@ class Updater:
 
     def _folders(self):
         found = []
-        for getter in (get_plugins_dir, get_cache_dir, get_documents_dir):
+        for getter in (get_cache_dir, get_documents_dir, get_plugins_dir):
             if getter is None:
                 continue
             try:
