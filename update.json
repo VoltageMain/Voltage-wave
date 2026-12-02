@@ -1,0 +1,11 @@
+{
+  "version": "2.8.0",
+  "min_app_version": "12.10.6",
+  "url": "https://github.com/VoltageMain/Voltage-wave/releases/download/v2.8.0/Voltage_Wave_2.8.0.elyx",
+  "changelog": [
+    "Import YouTube Music playlists fully, including long lists and continuation pages",
+    "Play tracks that come from an imported playlist",
+    "Fix the track strip alignment so artwork sits on a straight line",
+    "Add update check through GitHub releases"
+  ]
+}

@@ -1,0 +1,8 @@
+id: voltage_wave
+name: "Voltage Wave"
+description: "Музыкальный плеер внутри Telegram: SoundCloud без регистрации, YouTube, импорт плейлистов из YouTube Music, локальные плейлисты, предзагрузка следующих треков и кэш потоков. Свой интерфейс, который подстраивается под тему приложения: встроенные настройки интерфейса: стили «жидкое стекло» и «минималистичный», свои обои (фото или видео), размытие фона и эффекты дождя или снега.\n\nЗапуск: строка «Открыть плеер» в настройках плагина, меню вложений в чате, главное меню или команда .wave.\n\n———\n\nA music player inside Telegram: SoundCloud without an account, YouTube, YouTube Music playlist import, local playlists, prefetch of upcoming tracks and a stream cache. A custom interface that follows the app theme: an in-player interface panel with liquid glass and minimal styles, custom image or video wallpapers, background blur, and rain or snow effects.\n\nTo start: the “Open player” row in the plugin settings, the chat attach menu, the main menu, or the .wave command."
+author: "@endware"
+version: "2.8.0"
+icon: "EvangelionEndware/0"
+app_version: ">=12.10.6"
+sdk_version: ">=1.4.4.3"

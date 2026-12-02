@@ -1,0 +1,5 @@
+builds/
+.elyx/cache/
+**/__pycache__/
+*.pyc
+.venv/
