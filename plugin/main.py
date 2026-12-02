@@ -16,12 +16,13 @@ from vw.screen import WaveUI
 from vw.updater import Updater
 
 __id__ = "voltage_wave"
+__min_version__ = ">=13.1.1"
 try:
     from elyx import metainfo as _metainfo
 
-    __version__ = str(_metainfo.get("version") or "2.8.0")
+    __version__ = str(_metainfo.get("version") or "2.8.1")
 except Exception:
-    __version__ = "2.8.0"
+    __version__ = "2.8.1"
 
 PREFETCH_LIMITS = [0, 2, 3, 5, 8]
 REQUEST_WALLPAPER_IMAGE = 7101

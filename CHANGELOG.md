@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.8.1
+
+- Raise the minimum supported client version to 13.1.1
+
 ## 2.8.0
 
 - Import YouTube Music playlists fully, including long lists and continuation pages
