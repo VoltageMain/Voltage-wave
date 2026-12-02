@@ -28,8 +28,7 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           gh release create "${{ github.ref_name }}" \
             --title "Voltage Wave $version" \
-            --generate-notes \
-            builds/Voltage_Wave_*.elyx || \
+            --generate-notes || true
           gh release upload "${{ github.ref_name }}" builds/Voltage_Wave_*.elyx --clobber
 
       - name: Update manifest
